@@ -1,0 +1,11 @@
+﻿  main.cpp
+  Apartment.cpp
+  cli.cpp
+  FavoriteList.cpp
+  House.cpp
+  menu.cpp
+  Property.cpp
+  PropertyCatalog.cpp
+  utils.cpp
+  Generating Code...
+  PP_Project_CPP.vcxproj -> C:\VS Projects\PP_Project_CPP\x64\Debug\PP_Project_CPP.exe
