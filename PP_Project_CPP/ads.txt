@@ -1,0 +1,10 @@
+House|Modern Family House|Spacious modern home with large garden and open living area.|320000|Cluj-Napoca, Romania|180|5|3|2|2|2016
+Apartment|City Center Apartment|Bright apartment close to shops, restaurants and public transport.|145000|Timisoara, Romania|75|3|2|1|1|2010
+House|Luxury Villa|Premium villa with swimming pool and large terrace.|780000|Bucharest, Romania|420|8|5|3|4|2018
+House|Cozy Suburban Home|Quiet residential area with backyard and garage.|210000|Arad, Romania|140|4|2|2|2|2005
+Apartment|Downtown Studio Loft|Compact loft perfect for young professionals.|98000|Brasov, Romania|45|1|1|1|0|2014
+House|Mountain View Chalet|Beautiful chalet with wooden interior and mountain views.|350000|Sinaia, Romania|200|6|3|2|2|2012
+House|Lakeside Cottage|Relaxing cottage near the lake with private dock.|265000|Oradea, Romania|160|5|2|2|2|2008
+House|Modern Duplex|Stylish duplex with separate entrances and garden.|295000|Iasi, Romania|190|6|3|2|2|2017
+House|Historic Townhouse|Renovated historic property with classic architecture.|410000|Sibiu, Romania|220|7|3|3|1|1935
+House|Eco Smart Home|Energy-efficient home with solar panels and smart systems.|360000|Timisoara, Romania|170|5|3|2|2|2021

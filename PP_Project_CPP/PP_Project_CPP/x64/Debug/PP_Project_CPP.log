@@ -1,0 +1,9 @@
+﻿  Apartment.cpp
+  FavoriteList.cpp
+  House.cpp
+  Property.cpp
+  PropertyCatalog.cpp
+  cli.cpp
+  Generating Code...
+  LINK : C:\VS Projects\PP_Project_CPP\x64\Debug\PP_Project_CPP.exe not found or not built by the last incremental link; performing full link
+  PP_Project_CPP.vcxproj -> C:\VS Projects\PP_Project_CPP\x64\Debug\PP_Project_CPP.exe
